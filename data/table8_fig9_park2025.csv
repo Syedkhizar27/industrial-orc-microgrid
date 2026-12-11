@@ -1,0 +1,12 @@
+quantity,unit,value,source
+mass_flow,kg/s,1.6025,Fig. 9
+turbine_pressure_ratio,-,9.5,Table 8
+net_efficiency,%,15.91,Table 8
+gross_efficiency,%,17.04,Table 8
+net_power,kWe,52.98,Table 8
+gross_power,kWe,56.76,Table 8
+turbine_power,kW,60.18,Fig. 9
+pump_power,kW,3.42,Fig. 9
+evaporator_duty,kW,333.01,Fig. 9
+regenerator_duty,kW,132.81,Fig. 9
+condenser_duty,kW,274.35,Fig. 9

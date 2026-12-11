@@ -1,0 +1,11 @@
+coolprop
+numpy
+scipy
+pandas
+matplotlib
+pymoo
+pytest
+jupyterlab
+pvlib
+highspy
+scikit-learn

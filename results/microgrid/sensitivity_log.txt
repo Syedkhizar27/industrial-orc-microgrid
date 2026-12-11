@@ -1,0 +1,22 @@
+base                         cost   522.2k  ORC value   11.0k  PV   2026 BESS      0 TES     0
+Electricity tariff low       cost   436.2k  ORC value   -8.7k  PV   1868 BESS      0 TES     0
+Electricity tariff high      cost   583.0k  ORC value   27.6k  PV   2596 BESS   2170 TES     0
+Export price low             cost   540.3k  ORC value   12.7k  PV   1398 BESS      0 TES     0
+Export price high            cost   481.3k  ORC value   12.0k  PV   2529 BESS      0 TES     0
+Gas price low                cost   488.6k  ORC value   10.5k  PV   1965 BESS      0 TES     0
+Gas price high               cost   542.8k  ORC value   11.0k  PV   2026 BESS      0 TES   176
+PV capex low                 cost   482.8k  ORC value    5.5k  PV   2438 BESS      0 TES     0
+PV capex high                cost   555.3k  ORC value   16.0k  PV   1621 BESS      0 TES     0
+BESS capex low               cost   519.1k  ORC value   10.0k  PV   2566 BESS   2174 TES     0
+BESS capex high              cost   522.2k  ORC value   11.0k  PV   2026 BESS      0 TES     0
+ORC capex low                cost   500.9k  ORC value   32.3k  PV   2026 BESS      0 TES     0
+ORC capex high               cost   543.5k  ORC value  -10.3k  PV   2026 BESS      0 TES     0
+Discount rate low            cost   493.2k  ORC value   16.3k  PV   2168 BESS      0 TES   104
+Discount rate high           cost   551.6k  ORC value    5.1k  PV   1868 BESS      0 TES     0
+ORC capex 1500 value 51589
+ORC capex 2500 value 31284
+ORC capex 3500 value 10979
+ORC capex 4500 value -9327
+ORC capex 5500 value -29632
+ORC capex 6500 value -49937
+ORC break-even capex (USD/kW): 4040.681953622953

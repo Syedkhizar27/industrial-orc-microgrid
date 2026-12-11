@@ -1,0 +1,5 @@
+with ORC: 60 Pareto points, 247 s
+without ORC: 60 Pareto points, 261 s
+with ORC: min-cost 523,896 USD/yr, min-CO2 633 t/yr, knee row 29: PV 3082 kWp, BESS 3852 kWh, TES 863 kWh_th, cost 577,219, CO2 767
+without ORC: min-cost 534,899 USD/yr, min-CO2 781 t/yr, knee row 28: PV 3349 kWp, BESS 4078 kWh, TES 222 kWh_th, cost 581,989, CO2 914
+S0 baseline: 636,080 USD/yr, 2,344 t/yr
